@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Krikbuzz Live · India vs Australia</title><meta name="theme-color" content="#092f2a"><link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><div><img width="34" height="34" src="/icon.svg" alt=""><strong>Krikbuzz</strong><em>LIVE</em><a href="#feedNav">Match centre</a><a href="#predict">Predictions</a><a href="#rank">Leaderboard</a><button id="account">Sign in</button></div></header>
+<main><div class="top"><div><div class="kicker">T20 SERIES &nbsp; / &nbsp; SIMULATED MATCH</div><h1>India <span>vs</span> Australia</h1></div><small id="status" role="status">Connecting…</small></div>
+<section class="hero" aria-label="Live scoreboard">
+<svg viewBox="0 0 660 300" aria-hidden="true"><defs>
+<radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".25" stop-color="#baeaff" stop-opacity=".55"/><stop offset="1" stop-color="#399fff" stop-opacity="0"/></radialGradient>
+<pattern id="lamps" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fff" rx="2"/></pattern>
+<pattern id="crowd" width="51" height="18" patternUnits="userSpaceOnUse"><path stroke="#859bdd" stroke-linecap="round" stroke-width="2.6" d="M3 3h1m4 9h1m9-5h1m12 8h1m12-12h1"/><path stroke="#eefeff" stroke-width="2" d="M11 7h2m14-3h3m6 7h3m6 4h3"/></pattern>
+<g id="tower"><path stroke="#5390d0" stroke-width="4" d="M-10 0l-7 160M10 0l7 160"/><path stroke="#5390d0" stroke-width="2" d="M-10 20l22 19-24 18 26 24-29 25 30 28" fill="none"/><circle r="115" fill="url(#glow)"/><rect x="-48" y="-24" width="96" height="48" fill="url(#lamps)"/></g>
+</defs>
+<use href="#tower" transform="translate(145 112) rotate(-10) scale(.58)"/><use href="#tower" transform="translate(320 78) rotate(-4) scale(.81)"/><use href="#tower" transform="translate(560 46) rotate(10)"/>
+<path d="M0 115Q390 260 660 92V300H0" fill="#12275c" stroke="#91c6ff" stroke-width="4"/>
+<path d="M0 119Q390 264 660 96V300H0" fill="url(#crowd)"/>
+<path d="M0 155Q390 301 660 132" fill="none" stroke="#304ecd" stroke-width="13"/>
+<path d="M0 156Q390 302 660 133" fill="none" stroke="#94c9ff" stroke-width="2"/>
+<ellipse cx="308" cy="323" rx="405" ry="98" fill="#137366" stroke="#8bdbb5" stroke-width="6"/>
+<path d="M327 300l53-57h41l46 57" fill="#9aaf88"/>
+<path d="M382 262h38m-28-4v-24h17v24m-8-24v24" stroke="#fcf9cb" stroke-width="3" fill="none"/>
+<path d="M490 257Q558 130 369 98" fill="none" stroke="#d6fe59" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="369" cy="98" r="9" fill="#dcff5a"/></svg>
+<div id="score" aria-live="polite">Loading score…</div></section>
+<div id="ribbon"></div><div class="layout"><div><nav id="feedNav"><button class="active" data-tab="feed">Ball by ball</button><button data-tab="card">Scorecard</button><button data-tab="chat">Fan chat</button></nav>
+<section id="feed" aria-label="Recent deliveries"></section><section id="card" hidden></section><section id="chat" hidden><div id="messages"></div><form id="send"><input aria-label="Chat message" placeholder="Join the conversation" maxlength="280" required><button>Send</button></form></section></div>
+<aside><section id="predict"><h2>Predict the over</h2><div id="prediction"></div><small>10 pts for exact · 3 pts for adjacent</small></section>
+<section><h2>✦ Ask the match</h2><div class="chips"><button>Top scorer</button><button>Run rate</button><button>Wickets</button></div><form id="ask"><input placeholder="Who is the top scorer?" aria-label="Match question" maxlength="250" required><button type="button" hidden id="voice">Voice</button><button>Ask</button></form><p id="answer" role="status">Ask about this innings’ score, wickets or run rate.</p></section>
+<section id="recap" hidden></section><section id="rank"><h2>Leaderboard</h2><div id="board"></div></section></aside></div>
+<footer>Demo match · Simulated T20 · India vs Australia</footer></main>
+<dialog><form id="auth"><button type="button" id="close" aria-label="Close">×</button><h2>Sign in</h2><input hidden name="name" placeholder="Display name" aria-label="Display name" maxlength="35"><input type="email" name="email" placeholder="Email" aria-label="Email" required><input name="password" type="password" placeholder="Password · 8+ characters" aria-label="Password" minlength="8" required><button>Continue</button><button id="toggle" type="button">Create account</button><output></output></form></dialog><div id="toast" role="alert" hidden></div></body></html>
