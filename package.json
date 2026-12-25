@@ -1,0 +1,9 @@
+{
+  "name": "krikbuzz-live",
+  "private": true,
+  "type": "module",
+  "dependencies": {"ws": "^8.18.3"},
+  "engines": {"node": ">=22.18"},
+  "scripts": {"start": "node server.js", "test": "node --test test.js replay.test.js ai.test.js gemini.test.js"}
+}
+
